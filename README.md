@@ -10,7 +10,7 @@ Mata Kuliah Pengolahan Citra dan Visi Komputer (PCVK)
 |---|---|---|
 | Destian Dwi Hardika | - | Dataset & Praproses |
 | Raditya Riefki | — | Segmentasi & ROI |
-| Indhira Yuantika Christy | — | Ekstraksi Fitur |
+| Indhira Yuantika Christy | 244107020171 | Ekstraksi Fitur |
 | Fifa Nuurun Halizah | — | Klasifikasi & Evaluasi |
 
 ---
