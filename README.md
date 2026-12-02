@@ -9,7 +9,7 @@ Mata Kuliah Pengolahan Citra dan Visi Komputer (PCVK)
 | Anggota | NIM | Bagian |
 |---|---|---|
 | Destian Dwi Hardika | - | Dataset & Praproses |
-| Raditya Riefki | — | Segmentasi & ROI |
+| Raditya Riefki | 244107020204 | Segmentasi & ROI |
 | Indhira Yuantika Christy | 244107020171 | Ekstraksi Fitur |
 | Fifa Nuurun Halizah | — | Klasifikasi & Evaluasi |
 
@@ -50,24 +50,6 @@ memiliki citra di kedua kelas sehingga split per citra akan menyebabkan *data le
 
 ---
 
-## Hasil
-
-Diuji pada **345 citra test** yang belum pernah dilihat model:
-
-| Konfigurasi | Accuracy | Sensitivity | Specificity | F1 | AUC |
-|---|---|---|---|---|---|
-| **CLAHE + Whole + LBP + SVM** ⭐ | **73,6%** | **79,6%** | 67,1% | 76,0% | **0,815** |
-| CLAHE + Whole + GLCM+LBP+bentuk + SVM | 72,2% | 75,7% | 68,3% | 74,1% | 0,801 |
-| Tanpa CLAHE + Whole + gabungan + SVM | 71,0% | 81,2% | 59,8% | 74,6% | 0,769 |
-| CLAHE + ROI + gabungan + SVM | 67,5% | 82,9% | 50,6% | 72,8% | 0,727 |
-| GLCM saja (SVM) | 55,1% | 56,4% | 53,7% | 56,8% | 0,567 |
-
-**Temuan utama**
-1. **CLAHE bermanfaat** (+1,2 poin accuracy dibanding tanpa CLAHE).
-2. **ROI otomatis di sekitar apex justru lebih rendah** dari whole-image — crop membuang konteks global,
-   dan sebagian apex meleset pada gigi yang terpotong tepi citra.
-3. **LBP (59 fitur) lebih kuat dari GLCM (4 fitur)** pada dataset ini; gabungan keduanya tidak selalu menang.
-4. **SVM konsisten mengalahkan Random Forest** di 8 dari 8 pasangan skenario.
 
 ---
 
