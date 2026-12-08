@@ -1,0 +1,38 @@
+# === Dataset (jangan di-commit — unduh dari Zenodo) ===
+Lesion_Dataset/
+*.TIF
+*.tif
+*.zip
+
+# === Output eksperimen (besar & bisa direproduksi) ===
+proyek_pcvk_cache/
+*.npz
+*.joblib
+*.pkl
+hasil_skenario.csv
+
+# === Jupyter / Colab ===
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.virtual_documents/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# === Office temp ===
+~$*.docx
+~$*.pptx
+~$*.xlsx
